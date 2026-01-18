@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Electric Banana Land</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Headerbild -->
+  <header class="top-header"></header>
+
+    <main>
+    <!-- Sidomeny -->
+    <aside>
+      <input type="text" placeholder="Sök djur...">
+    <nav>
+         <ul>
+            <li><a href="#" id="about-link" class="hover-icon lightning">OM OSS</a></li>
+             <li><a href="#" id="contact-link" class="hover-icon banana">BANANKONTAKT</a></li>
+             <li><a href="#" id="find-link" class="hover-icon mushroom">HITTA HIT</a></li>
+             <li><a href="#" id="start-link" class="hover-icon lightning">START</a></li>
+         </ul>
+    </nav>
+
+    </aside>
+
+    <!-- Galleriet -->
+    <section class="animals-section">
+
+      <!-- Titel & beskrivning -->
+      <header class="inner-header">
+        <h1>⚡🍌 ELECTRIC BANANA LAND 🍌⚡</h1>
+        <p class="subtitle">..ett trivsamt hem för djuren ifrån låtarna</p>
+      </header>
+
+      <div class="animal-gallery">
+
+        <!-- Maja Piraya -->
+        <article class="animal">
+          <div class="animal-image" onclick="showInfo('Maja Piraya')">
+            <img src="bilder/piraya.jpg" alt="Maja Piraya">
+            <div class="animal-info">
+              <h3 class="animal-name">Maja</h3>
+              <p>- Bitsk liten piraya. Gillar att lajja & hugga tag i en ...🍌</p>
+              <p>Född: 1998</p>
+              <p>Bor: I en skål på en sekretär.</p>
+              <p>Typ: Fisk</p>
+              <p>Art: Piraya <i>(pygocentrus nattereri)</i></p>
+              <p>Färg: Silvrig med röda tendenser</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pelikanen -->
+        <article class="animal">
+          <div class="animal-image" onclick="showInfo('Pelikan Pelle')">
+            <img src="bilder/pelikan.jpg" alt="Pelikan">
+            <div class="animal-info">
+              <h3 class="animal-name">Pelle</h3>
+              <p>- Käkar skräp & inte fisk. Är inte riktigt frisk.</p>
+              <p>Född: 1998</p>
+              <p>Bor: På stan</p>
+              <p>Typ: Fågel</p>
+              <p>Art: Pelikan <i>(pelecanus onocrotalus)</i></p>
+              <p>Färg: Vit med inslag av smuts</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Kameleont -->
+        <article class="animal">
+          <div class="animal-image" onclick="showInfo('Kameleonten Kim')">
+            <img src="bilder/kameleont.jpg" alt="Kameleonten Kim">
+            <div class="animal-info">
+              <h3 class="animal-name">Kim</h3>
+              <p>- En blandning av kamel & dront. En drontkamel eller nått sånt.</p>
+              <p>Född: 2006</p>
+              <p>Bor: Lite här & lite där</p>
+              <p>Typ: Reptil</p>
+              <p>Art: Kamelont <i>(chamaeleo chamaeleon)</i></p>
+              <p>Färg: Ibland röd, ibland blå</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Taxfri -->
+        <article class="animal">
+          <div class="animal-image" onclick="showInfo('Taxen Fri')">
+            <img src="bilder/tax.jpg" alt="Tax">
+            <div class="animal-info">
+              <h3 class="animal-name">Fri</h3>
+              <p>- En lurvig tax. Positiv till max!</p>
+              <p>Född: 1999</p>
+              <p>Bor: Lite här & lite där</p>
+              <p>Typ: Hund</p>
+              <p>Art: Tax <i>(meles meles)</i></p>
+              <p>Färg: Brun i diverse nyanser</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Sidofot -->
+  <footer>
+    <p>&copy; 2025 ⚡🍌 ELECTRIC BANANA LAND 🍌⚡</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>

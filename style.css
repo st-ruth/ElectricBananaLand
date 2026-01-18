@@ -1,0 +1,216 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Tahoma", sans-serif;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+.top-header {
+  background-image: url("bilder/header.jpg");
+  background-size: cover;       
+  background-position: center;
+  width: 100%;                 
+  height: 300px;               
+}
+
+
+main {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  flex-grow: 1;
+}
+
+
+aside {
+  background-color: #111;
+  padding: 1rem;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+aside input {
+  width: 100%;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 4px;
+
+}
+
+aside nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+aside nav a {
+  color: #9ad036;
+  text-decoration: none;
+  padding: 0.3rem 0.5rem;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+aside nav a:hover {
+  background-color: #ffde59;
+  color: #000;
+}
+
+
+aside nav a::before {
+  content: "";              
+  margin-right: 0.3rem;     
+  opacity: 0;
+  transform: translateY(-5px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  display: inline-block;
+}
+
+
+aside nav a:hover::before {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/*OM OSS*/
+#about-link::before {
+  content: "⚡";             
+}
+
+/*BANANKONTAKT*/
+#contact-link::before {
+  content: "🍌";            
+}
+
+/*HITTA HIT*/
+#find-link::before {
+  content: "🍄";             
+}
+
+/* START*/
+#start-link::before {
+  content: "⚡";             
+}
+
+
+.animals-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+
+.inner-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.inner-header h1 {
+  font-size: 2.4rem;
+  color: #ffde59;
+  margin-bottom: 0.4rem;
+}
+
+.inner-header .subtitle {
+  font-size: 1.2rem;
+  color: #ff0099;
+  opacity: 0.9;
+  margin-top: 0.2rem;
+}
+
+
+.animal-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 1rem;
+  justify-items: center;                 
+}
+
+
+@media (max-width: 1200px) {
+  .animal-gallery {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+}
+@media (max-width: 768px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+  .animal-gallery {
+    grid-template-columns: 1fr; 
+  }
+}
+
+
+.animal {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: 260px; 
+}
+
+.animal-image {
+  position: relative;
+}
+
+.animal img {
+  width: 200px;     
+  height: 200px;     
+  object-fit: cover; 
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+
+.animal-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  padding: 0.6rem;
+  opacity: 0;
+  transform: translateY(100%);
+  transition: all 0.25s ease;
+  border-radius: 0 0 8px 8px;
+  font-size: 0.9rem;
+}
+
+.animal-name {
+  color: #ff8800;
+  font-weight: bold;
+}
+
+
+.animal:hover .animal-info {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animal:hover img {
+  transform: scale(1.05);
+}
+
+
+footer {
+  background-color: #111;
+  text-align: center;
+  padding: 0.5rem;
+  color: #ff0099;
+  font-size: 0.7rem;
+}
